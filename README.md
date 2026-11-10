@@ -74,10 +74,12 @@
 | 名称 | 用途 | 使用环境 | 授权 / 费用 | 使用提示 | 项目来源 |
 | --- | --- | --- | --- | --- | --- |
 | **agent-reach** | 为 AI 助手接入网页搜索、文章读取和多个内容平台，根据平台选择合适的 CLI、API 或浏览器后端，减少逐个平台配置和切换的工作 | AI 助手 + 本机 CLI / MCP 等依赖 | 各组件及外部服务遵循各自条款 | 适合跨平台搜集资料与追踪讨论；先用 `agent-reach doctor --json` 检查可用后端，部分平台需要登录或额外配置 | [项目仓库](https://github.com/Panniantong/Agent-Reach) |
+| **answer-me-with-html** | 将复杂回答整理为 Markdown 草稿，再由内置 CLI 渲染为单页 HTML，支持流程图、时序图、对比表和时间线，页面可离线阅读 | 支持 Skills 且可运行本地命令的 AI 助手 + Node.js 20+ | MIT；模型费用另计 | 适合讲解原理、梳理代码结构和比较方案；可用 `npx skills add QingYunA/answer-me-with-html` 安装，使用时直接说“用 HTML 讲一下……” | [项目仓库](https://github.com/QingYunA/answer-me-with-html) · [技能文件](https://github.com/QingYunA/answer-me-with-html/blob/main/skills/answer-me-with-html/SKILL.md) |
 | **eli5** | 按读者的年龄、知识背景或职业调整解释方式，用熟悉的类比和分步说明讲清概念、代码与报错 | 支持 Skills 的 AI 助手 | MIT；模型费用另计 | 不只适合“解释给五岁小孩听”；可以指定“讲给非技术同事听”或“按研究生水平解释”，兼顾易懂与准确 | [项目仓库](https://github.com/DreambigOu/ELI5) · [技能文件](https://github.com/DreambigOu/ELI5/blob/main/skills/eli5/SKILL.md) |
 | **grill-me** | 通过持续追问梳理计划、设计和决策，检查隐含假设与尚未解决的分支，帮助把模糊想法变成明确选择 | 支持 Skills 的 AI 助手 | MIT；模型费用另计 | 选用 mattpocock/skills 中的版本；当前 `grill-me` 转交给 `grilling`，按决策依赖分轮提问并给出建议答案，适合实施前检验方案 | [项目仓库](https://github.com/mattpocock/skills) · [技能文件](https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md) · [实现](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md) |
 | **i-have-adhd** | 将 AI 回复组织成更容易开始执行的形式：先给下一步动作，复杂任务编号拆分，持续交代进度并减少岔题 | 支持 Skills 的 AI 助手 | MIT；模型费用另计 | 适合希望减少阅读负担、明确行动步骤的用户；用 `/i-have-adhd` 开启，`stop adhd mode` 关闭；这是输出风格辅助，不是诊断或治疗工具 | [项目仓库](https://github.com/ayghri/i-have-adhd) · [技能文件](https://github.com/ayghri/i-have-adhd/blob/main/skills/i-have-adhd/SKILL.md) |
 | **Playwright MCP** | 让 AI 助手通过结构化的可访问性快照操作真实浏览器，完成页面导航、表单填写、交互验证和网页自动化 | 支持 MCP 的 AI 助手 + Node.js 18+ | Apache-2.0；模型费用另计 | 由 Microsoft 维护；适合需要可重复浏览器操作的任务，登录态与浏览器数据涉及隐私，配置持久化用户目录时应谨慎 | [项目仓库](https://github.com/microsoft/playwright-mcp) |
+| **Sherlock（Hermes Agent Skill）** | 调用 Sherlock CLI，按用户名检索多个平台的公开账号链接，用于公开信息检索（OSINT）和个人数字足迹检查 | Hermes Agent + Sherlock CLI + 网络访问 | Skill 与底层工具均为 MIT；模型费用另计 | 选用 NousResearch/hermes-agent 中的 `sherlock`；同名账号不代表同一人，结果可能误报或漏报，需人工核实 | [技能文件](https://github.com/NousResearch/hermes-agent/blob/main/optional-skills/security/sherlock/SKILL.md) · [底层工具](https://github.com/sherlock-project/sherlock) |
 
 ## 提示词工程
 
@@ -89,6 +91,7 @@
 | 不想让 AI 输出太长                           | 简洁些             | 输出少于 20 行                                 | 用行数、字数或条数给出上限；“简洁”没有可核对的尺度               |
 | 看不懂 AI 给出的结论                         | 具体点、详细点     | 每个结论都给一个具体例子                       | 把“具体”落到每一个结论上，缺例子就是没做到                       |
 | 担心结论存在逻辑问题或不严谨                 | 严谨点             | 每个结论附上成立前提，并列出反例               | 要求写出前提和反例，等于让模型标出结论的适用范围与可能失效的情况 |
+| 快速抓住长文、报告或方案的重点 | TL;DR、总结一下 | `TL;DR：请用中文总结以下内容，先用 1 句话给出核心结论，再列最多 3 个要点；保留关键数字、适用条件和不确定性，不添加原文没有的信息。` | TL;DR 是“Too long; didn't read”的缩写，用来请求简短摘要；明确语言、结构和条数，便于检查输出 |
 
 这些写法让输出更容易核对，但不保证结论一定正确；涉及重要判断时仍需自行查证。
 
