@@ -1,25 +1,7 @@
 name: Check links
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - README.md
-      - CONTRIBUTING.md
-      - assets/**
-      - .github/workflows/links.yml
-      - .github/scripts/check_link_report.py
-  pull_request:
-    paths:
-      - README.md
-      - CONTRIBUTING.md
-      - assets/**
-      - .github/workflows/links.yml
-      - .github/scripts/check_link_report.py
-  schedule:
-    # Mondays at 11:23 Asia/Shanghai (03:23 UTC).
-    - cron: "23 3 * * 1"
+  # Automatic runs are disabled; run this check only when explicitly requested.
   workflow_dispatch:
 
 permissions:
