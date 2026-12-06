@@ -42,6 +42,7 @@
 | <img src="assets/icons/zotero.svg" width="20" height="20" alt=""> **Zotero**               | 收集、管理和引用论文、网页及其他研究资料   | Windows、macOS、Linux、iOS、Android | AGPL-3.0；云存储有免费额度       | 适合论文写作和浏览器抓取；附件较多时注意同步空间        | [官网](https://www.zotero.org/) · [官方仓库](https://github.com/zotero/zotero)    |
 | **Typora**               | 提供所见即所得的 Markdown 写作体验         | Windows、macOS、Linux               | 付费软件                         | 界面简洁，适合专注写作；购买前可使用官方试用版          | [官网](https://typora.io/)                                                        |
 | <img src="assets/icons/obsidian.svg" width="20" height="20" alt=""> **Obsidian**             | 在本地 Markdown 文件上建立双向链接知识库   | Windows、macOS、Linux、Android、iOS | 基础应用免费；同步和发布服务付费 | 数据保存在本地，插件较多；安装第三方插件前应检查来源    | [官网](https://obsidian.md/)                                                      |
+| **WeChat to Markdown（wx2md）** | 在浏览器本地将微信公众号文章导出为 Markdown，可连同图片打包为 ZIP | Chrome、Edge（Windows、macOS、Linux） | 开源版 MIT / 商店版提供免费功能和付费会员 | 开源版仅支持单篇公众号文章，适合归档到 Obsidian 等本地知识库 | [官网](https://wx2md.com/) · [官方仓库](https://github.com/wangshan9870/wechat-to-markdown) |
 | <img src="assets/icons/youdao.ico" width="20" height="20" alt=""> **有道词典**             | 提供查词、翻译、屏幕取词和语言学习功能     | Windows、macOS、Android、iOS、Web   | 免费基础功能 / 会员服务          | 桌面取词方便；文档翻译等高级能力可能需要会员            | [官网](https://cidian.youdao.com/) · [桌面版](https://fanyi.youdao.com/download/) |
 
 ## 网络、远程与存储
