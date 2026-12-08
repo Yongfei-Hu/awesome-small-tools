@@ -67,6 +67,7 @@
 | <img src="assets/icons/miniconda.svg" width="20" height="20" alt=""> **Miniconda**              | 提供精简的 Conda 和 Python 环境，用于隔离项目依赖            | Windows、macOS、Linux      | 按 Anaconda 条款使用 | 默认只含 Conda、Python 和少量基础包，比完整 Anaconda 更轻量               | [官方文档](https://www.anaconda.com/docs/getting-started/miniconda/main) · [下载](https://www.anaconda.com/download/success) |
 | <img src="assets/icons/cc-switch.png" width="20" height="20" alt=""> **CC Switch**              | 统一管理并切换 Claude Code、Codex 等 AI CLI 的供应商和配置   | Windows、macOS、Linux      | 开源免费             | 配置可能包含 API 凭据，备份、同步和导入配置时注意避免泄露                 | [官网](https://ccswitch.io/) · [官方仓库](https://github.com/farion1231/cc-switch)                                           |
 | <img src="assets/icons/magpie.png" width="20" height="20" alt=""> **magpie** | 统一管理和切换 Claude Code、Codex 等 AI 编程工具的模型与供应商，提供本地网关和多账号故障切换 | Windows、macOS、Linux | MIT；模型与外部服务费用另计 | 支持从 CC Switch 导入供应商；会修改工具配置并可读取已有登录信息，使用前备份配置、检查隐私设置并妥善保护凭据 | [官网](https://usemagpie.ai) · [官方仓库](https://github.com/yetone/magpie) · [下载](https://github.com/yetone/magpie-releases/releases/latest) |
+| **Orca** | 在独立的 Git 工作树中并行运行 Claude Code、Codex 等 AI 编程助手，集中分派任务并汇总结果 | Windows、macOS、Linux（桌面端），iOS、Android（配套应用） | MIT | 使用自己的编程助手账号或订阅，移动端配对后可接收通知和回复 | [官网](https://orca.dev/) · [官方仓库](https://github.com/stablyai/orca) |
 
 ## AI Skills
 
